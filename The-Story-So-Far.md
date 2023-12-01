@@ -1,1 +1,1 @@
-The project origin arose from the original hits: RA-0002125 from which this project started (below) were identified by Ken Pearce HTS screening of xxk from ----- sets in 2023. 
+The project origin arose from the original hits: RA-0002125 from which this project started (below) were identified by Ken Pearce HTS screening of ChemBridge 57K HTS in 2023. 
