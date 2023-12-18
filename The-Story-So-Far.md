@@ -2,3 +2,9 @@ Dr. Hadia Almahli (Research fellow) in Prof. Matthew Todd's lab at University Co
 of the original hit and purchased them from Molport. She re-synthesized the original hit which was sent with purchased analogues to the University of North Carolina at Chapel Hill (UNC) for testing their activity. You can find the spreadsheet [here](https://github.com/StructuralGenomicsConsortium/CNP22-CHIKV-Nsp2-Protease/files/13702948/CHIKV-RA-0002125-Final.Registered-Shipped.Analogs.to.UNC_registered.ods)
 
 The re-synthetic scheme of the original hit is [here](https://github.com/StructuralGenomicsConsortium/CNP22-CHIKV-Nsp2-Protease/assets/133207721/edb81f66-6384-4f0a-a350-776c703cf17e)
+
+The biological data showed that our 10 purchased analogues did not show activity against CHIKV-Nsp2.
+[nsp2 data aug 31-Hadia's analogues in blue - Copy.xlsx](https://github.com/StructuralGenomicsConsortium/CNP22-CHIKV-Nsp2-Protease/files/13703576/nsp2.data.aug.31-Hadia.s.analogues.in.blue.-.Copy.xlsx)
+That's why we terminated this series in Sep 2023.
+The re-synthetic hit is still awaiting for shipment to our collaborator at UNC with the next shipment.
+
