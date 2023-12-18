@@ -1,1 +1,1 @@
-The project origin arose from the original hits: RA-0002125 from which this project started were identified by Ken Pearce HTS screening of ChemBridge 57K HTS in 2023.
+The project origin arose from the original hits: RA-0002125 (IC50= 20.2 micromolar) from which this project started were identified by Ken Pearce HTS screening of ChemBridge 57K HTS in 2023.
