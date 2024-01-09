@@ -1,7 +1,9 @@
 Dr. Hadia Almahli (Research fellow) in Prof. Matthew Todd's lab at University College London (UCL) selected 10 analogues 
+of the original hit RA-0002125 and purchased them from Molport. 
+
 ![image](https://github.com/StructuralGenomicsConsortium/CNP22-CHIKV-Nsp2-Protease/assets/133207721/919d959a-42ed-4d24-a59e-ccb7c098250a)
 
-of the original hit RA-0002125 and purchased them from Molport. She re-synthesized the original hit RA-0002125 which was sent with purchased analogues to the University of North Carolina at Chapel Hill (UNC) for testing their activity. You can find the spreadsheet [here](https://github.com/StructuralGenomicsConsortium/CNP22-CHIKV-Nsp2-Protease/files/13702948/CHIKV-RA-0002125-Final.Registered-Shipped.Analogs.to.UNC_registered.ods)
+Dr. Hadia Almahli re-synthesized the original hit RA-0002125 which was sent with purchased analogues to the University of North Carolina at Chapel Hill (UNC) for testing their activity. You can find the spreadsheet [here](https://github.com/StructuralGenomicsConsortium/CNP22-CHIKV-Nsp2-Protease/files/13702948/CHIKV-RA-0002125-Final.Registered-Shipped.Analogs.to.UNC_registered.ods)
 
 The re-synthetic scheme of the original hit is RA-0002125 [here](https://github.com/StructuralGenomicsConsortium/CNP22-CHIKV-Nsp2-Protease/assets/133207721/edb81f66-6384-4f0a-a350-776c703cf17e)
 
