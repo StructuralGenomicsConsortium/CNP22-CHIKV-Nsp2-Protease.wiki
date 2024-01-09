@@ -1,12 +1,15 @@
-Dr. Hadia Almahli (Research fellow) in Prof. Matthew Todd's lab at University College London (UCL) selected 10 [analogues](https://github.com/StructuralGenomicsConsortium/CNP22-CHIKV-Nsp2-Protease/assets/133207721/3dcd8994-be41-4f2c-a4b1-64742b55760c)
+Dr. Hadia Almahli (Research fellow) in Prof. Matthew Todd's lab at University College London (UCL) selected 10 analogues 
 ![image](https://github.com/StructuralGenomicsConsortium/CNP22-CHIKV-Nsp2-Protease/assets/133207721/919d959a-42ed-4d24-a59e-ccb7c098250a)
 
-of the original hit and purchased them from Molport. She re-synthesized the original hit which was sent with purchased analogues to the University of North Carolina at Chapel Hill (UNC) for testing their activity. You can find the spreadsheet [here](https://github.com/StructuralGenomicsConsortium/CNP22-CHIKV-Nsp2-Protease/files/13702948/CHIKV-RA-0002125-Final.Registered-Shipped.Analogs.to.UNC_registered.ods)
+of the original hit RA-0002125 and purchased them from Molport. She re-synthesized the original hit RA-0002125 which was sent with purchased analogues to the University of North Carolina at Chapel Hill (UNC) for testing their activity. You can find the spreadsheet [here](https://github.com/StructuralGenomicsConsortium/CNP22-CHIKV-Nsp2-Protease/files/13702948/CHIKV-RA-0002125-Final.Registered-Shipped.Analogs.to.UNC_registered.ods)
 
-The re-synthetic scheme of the original hit is [here](https://github.com/StructuralGenomicsConsortium/CNP22-CHIKV-Nsp2-Protease/assets/133207721/edb81f66-6384-4f0a-a350-776c703cf17e)
+The re-synthetic scheme of the original hit is RA-0002125 [here](https://github.com/StructuralGenomicsConsortium/CNP22-CHIKV-Nsp2-Protease/assets/133207721/edb81f66-6384-4f0a-a350-776c703cf17e)
+
+![image](https://github.com/StructuralGenomicsConsortium/CNP22-CHIKV-Nsp2-Protease/assets/133207721/4b9a0648-92ca-49d1-a109-d99f98f52430)
+
 
 The biological data showed that our 10 purchased analogues did not show activity against CHIKV-Nsp2.
 [nsp2 data aug 31-Hadia's analogues in blue - Copy.xlsx](https://github.com/StructuralGenomicsConsortium/CNP22-CHIKV-Nsp2-Protease/files/13703576/nsp2.data.aug.31-Hadia.s.analogues.in.blue.-.Copy.xlsx)
 That's why we terminated this series in Sep 2023.
-The re-synthetic hit is still awaiting for shipment to our collaborator at UNC with the next shipment.
+The re-synthetic hit RA-0002125 is still awaiting for shipment to our collaborator at UNC with the next shipment.
 
