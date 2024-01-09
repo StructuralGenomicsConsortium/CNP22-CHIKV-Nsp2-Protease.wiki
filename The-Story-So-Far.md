@@ -1,4 +1,4 @@
-Dr. Hadia Almahli (Research fellow) in Prof. Matthew Todd's lab at University College London (UCL) selected 10 analogues 
+Dr. Hadia Almahli [Research fellow](https://github.com/HadiaAmahli) in Prof. Matthew Todd's lab at University College London (UCL) selected 10 analogues 
 of the original hit RA-0002125 and purchased them from Molport. 
 
 ![image](https://github.com/StructuralGenomicsConsortium/CNP22-CHIKV-Nsp2-Protease/assets/133207721/919d959a-42ed-4d24-a59e-ccb7c098250a)
