@@ -15,3 +15,5 @@ The biological data showed that our 10 purchased analogues did not show activity
 That's why we terminated this series in Sep 2023.
 The re-synthetic hit RA-0002125 is still awaiting for shipment to our collaborator at UNC with the next shipment.
 
+On 15th March 2024, the resynthetic original hit RA-0002125-02 has been sent for for Gel-based assay (by Dr. Egor Tchesnokov at Götte Laboratory) and Picogreen assay by Dr. Xuelin Bian at Jim Sacchettini lab.
+
