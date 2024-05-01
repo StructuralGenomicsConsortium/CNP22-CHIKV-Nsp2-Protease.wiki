@@ -18,7 +18,7 @@ The re-synthetic hit RA-0002125 is still awaiting for shipment to our collaborat
 On 15th March 2024, the resynthetic original hit RA-0002125-02 has been sent for for Gel-based assay (by Dr. Egor Tchesnokov at Götte Laboratory) and Picogreen assay by Dr. Xuelin Bian at Jim Sacchettini lab. See [here](https://avidd.signalsnotebook2.perkinelmercloud.us/elements/entity/excel:8788c147-89d0-4336-8102-0b8497c8bab8).
 
 On 12th April 2024, the picogreen assay [data](https://github.com/StructuralGenomicsConsortium/CNP22-CHIKV-Nsp2-Protease/files/15068883/CDD.Excel.Export.-.2024-04-12_AViDDUCL-0008_Hadia.xlsx)
-of the re-synthetic original hit RA-0002125-02 showed no activity vis CHIKV-NSP2-protease, that's why we will park this project.
+of the re-synthetic original hit RA-0002125-02 showed no activity vis CHIKV-NSP2-protease, that's why we will end this project.
 ![image](https://github.com/StructuralGenomicsConsortium/CNP22-CHIKV-Nsp2-Protease/assets/133207721/d3aac24d-9f78-4891-a00d-a8e412e20b3b)
 
 
